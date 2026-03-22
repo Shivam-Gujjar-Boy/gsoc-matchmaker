@@ -1,0 +1,1776 @@
+{
+  "organizations": [
+    {
+      "org_name": "Haiku",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/haiku",
+      "contribution_guide_url": "https://www.haiku-os.org/community/gsoc/",
+      "known_patterns": ["/community/gsoc/2026/ideas", "/community/gsoc/2026/projects", "/gsoc/2026/ideas.md"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "TensorFlow",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/tensorflow",
+      "contribution_guide_url": "https://www.tensorflow.org/community/gsoc",
+      "known_patterns": ["/community/gsoc/2026/ideas", "/gsoc/ideas", "/docs/gsoc-2026.md"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "LLVM",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/llvm",
+      "contribution_guide_url": "https://llvm.org/GSoC/2026.html",
+      "known_patterns": ["/GSoC/2026.html", "/GSoC/ideas-2026.html", "/docs/gsoc-2026.md"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Blender",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/blender",
+      "contribution_guide_url": "https://projects.blender.org/gsoc/gsoc-2026",
+      "known_patterns": ["/gsoc/gsoc-2026", "/gsoc/ideas-2026", "/blender/gsoc/-/wikis/2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Wikimedia",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/wikimedia",
+      "contribution_guide_url": "https://www.mediawiki.org/wiki/Google_Summer_of_Code_2026",
+      "known_patterns": ["/wiki/Google_Summer_of_Code_2026", "/wiki/GSoC/2026/ideas", "/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Apache Software Foundation",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/apache",
+      "contribution_guide_url": "https://cwiki.apache.org/confluence/display/GSOC/GSoC+2026",
+      "known_patterns": ["/confluence/display/GSOC/GSoC+2026", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "GNOME",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gnome",
+      "contribution_guide_url": "https://wiki.gnome.org/GoogleSummerOfCode/2026",
+      "known_patterns": ["/GoogleSummerOfCode/2026", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "KDE",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/kde",
+      "contribution_guide_url": "https://community.kde.org/Google_Summer_of_Code/2026",
+      "known_patterns": ["/Google_Summer_of_Code/2026", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Python Software Foundation",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/python",
+      "contribution_guide_url": "https://wiki.python.org/moin/GoogleSummerOfCode/2026",
+      "known_patterns": ["/moin/GoogleSummerOfCode/2026", "/gsoc/2026/project-ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Rust",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/rust",
+      "contribution_guide_url": "https://rust-lang.github.io/gsoc-ideas-2026/",
+      "known_patterns": ["/gsoc-ideas-2026/", "/gsoc/2026/ideas"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "OpenCV",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/opencv",
+      "contribution_guide_url": "https://github.com/opencv/opencv/wiki/GSoC_2026",
+      "known_patterns": ["/wiki/GSoC_2026", "/wiki/gsoc-ideas-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "NumFOCUS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/numfocus",
+      "contribution_guide_url": "https://numfocus.org/gsoc-2026",
+      "known_patterns": ["/gsoc-2026", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "CERN",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/cern",
+      "contribution_guide_url": "https://gsoc.web.cern.ch/ideas-2026",
+      "known_patterns": ["/ideas-2026", "/gsoc/2026/projects"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "OpenWrt",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/openwrt",
+      "contribution_guide_url": "https://openwrt.org/gsoc/2026/start",
+      "known_patterns": ["/gsoc/2026/start", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "PostgreSQL",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/postgresql",
+      "contribution_guide_url": "https://wiki.postgresql.org/wiki/Google_Summer_of_Code_2026",
+      "known_patterns": ["/wiki/Google_Summer_of_Code_2026", "/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "X.Org",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/xorg",
+      "contribution_guide_url": "https://gitlab.freedesktop.org/xorg/gsoc/2026/-/wikis",
+      "known_patterns": ["/gsoc/2026/-/wikis", "/gsoc/ideas-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Drupal",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/drupal",
+      "contribution_guide_url": "https://www.drupal.org/community/gsoc/2026",
+      "known_patterns": ["/community/gsoc/2026", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Jenkins",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/jenkins",
+      "contribution_guide_url": "https://www.jenkins.io/projects/gsoc/2026/",
+      "known_patterns": ["/projects/gsoc/2026/", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "INCF",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/incf",
+      "contribution_guide_url": "https://www.incf.org/gsoc-2026",
+      "known_patterns": ["/gsoc-2026", "/gsoc/2026/projects"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "OWASP",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/owasp",
+      "contribution_guide_url": "https://owasp.org/www-project-gsoc-2026/",
+      "known_patterns": ["/www-project-gsoc-2026/", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "OpenMRS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/openmrs",
+      "contribution_guide_url": "https://wiki.openmrs.org/display/GSOC/GSOC+2026",
+      "known_patterns": ["/display/GSOC/GSOC+2026", "/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Sugar Labs",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/sugar-labs",
+      "contribution_guide_url": "https://wiki.sugarlabs.org/go/Google_Summer_of_Code/2026",
+      "known_patterns": ["/go/Google_Summer_of_Code/2026", "/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Sylabs",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/sylabs",
+      "contribution_guide_url": "https://sylabs.io/gsoc-2026/",
+      "known_patterns": ["/gsoc-2026/", "/gsoc/2026/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Duke University",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/duke",
+      "contribution_guide_url": "https://pratt.duke.edu/gsoc-2026",
+      "known_patterns": ["/gsoc-2026", "/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "RDK",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/rdk",
+      "contribution_guide_url": "https://www.rdkcentral.org/gsoc-2026",
+      "known_patterns": ["/gsoc-2026", "/gsoc/2026/projects"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Haskell",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/haskell",
+      "contribution_guide_url": "https://wiki.haskell.org/Google_Summer_of_Code_2026",
+      "known_patterns": ["/wiki/Google_Summer_of_Code_2026", "/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "OCF",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/ocf",
+      "contribution_guide_url": "https://ocf.berkeley.edu/gsoc/2026/",
+      "known_patterns": ["/gsoc/2026/", "/gsoc/ideas-2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Open Source Robotics Foundation",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/osrf",
+      "contribution_guide_url": "https://gazebosim.org/gsoc/2026",
+      "known_patterns": ["/gsoc/2026", "/gsoc/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "OpenWISP",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/openwisp",
+      "contribution_guide_url": "https://openwisp.org/gsoc/2026/",
+      "known_patterns": ["/gsoc/2026/", "/ideas"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Fossasia",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/fossasia",
+      "contribution_guide_url": "https://gci.fossasia.org/gsoc-2026",
+      "known_patterns": ["/gsoc-2026", "/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Public Lab",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/publiclab",
+      "contribution_guide_url": "https://publiclab.org/wiki/gsoc-2026",
+      "known_patterns": ["/wiki/gsoc-2026", "/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "BioJava",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/biojava",
+      "contribution_guide_url": "https://github.com/biojava/biojava/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026", "/gsoc/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "BioPerl",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/bioperl",
+      "contribution_guide_url": "https://github.com/bioperl/bioperl-l/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026", "/gsoc"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Biopython",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/biopython",
+      "contribution_guide_url": "https://github.com/biopython/biopython/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Ceph",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/ceph",
+      "contribution_guide_url": "https://github.com/ceph/ceph/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "CFM",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/cfm",
+      "contribution_guide_url": "https://github.com/CFM-HSUG/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Cockroach Labs",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/cockroach-labs",
+      "contribution_guide_url": "https://github.com/cockroachdb/cockroach/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "D3",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/d3",
+      "contribution_guide_url": "https://github.com/d3/d3/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "DAGMC",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/dagmc",
+      "contribution_guide_url": "https://github.com/svalinn/DAGMC/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Database Labs",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/database-labs",
+      "contribution_guide_url": "https://github.com/cmusatyalab/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "DialoGPT",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/dialogpt",
+      "contribution_guide_url": "https://github.com/microsoft/DialoGPT/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "FFMPEG",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/ffmpeg",
+      "contribution_guide_url": "https://trac.ffmpeg.org/wiki/GoogleSummerOfCode/2026",
+      "known_patterns": ["/wiki/GoogleSummerOfCode/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Frost",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/frost",
+      "contribution_guide_url": "https://github.com/Frost-Community/Frost/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "GEOS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/geos",
+      "contribution_guide_url": "https://github.com/libgeos/geos/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Goumbook",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/goumbook",
+      "contribution_guide_url": "https://github.com/goumbook/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Graphene",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/graphene",
+      "contribution_guide_url": "https://github.com/GrapheneOS/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Green Software Foundation",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gsf",
+      "contribution_guide_url": "https://github.com/Green-Software-Foundation/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "GriPy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gripy",
+      "contribution_guide_url": "https://github.com/gripy-dev/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "H3",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/h3",
+      "contribution_guide_url": "https://github.com/uber/h3/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "HDF Group",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/hdf-group",
+      "contribution_guide_url": "https://github.com/HDFGroup/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "HPC",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/hpc",
+      "contribution_guide_url": "https://github.com/hpc/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Hyperledger",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/hyperledger",
+      "contribution_guide_url": "https://wiki.hyperledger.org/display/GSOC/GSoC+2026",
+      "known_patterns": ["/display/GSOC/GSoC+2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "ITK",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/itk",
+      "contribution_guide_url": "https://github.com/InsightSoftwareConsortium/ITK/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Jupyter",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/jupyter",
+      "contribution_guide_url": "https://github.com/jupyter/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Knative",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/knative",
+      "contribution_guide_url": "https://github.com/knative/community/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Krita",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/krita",
+      "contribution_guide_url": "https://github.com/KDE/krita/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "LibreOffice",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/libreoffice",
+      "contribution_guide_url": "https://wiki.documentfoundation.org/Development/GSoC/2026",
+      "known_patterns": ["/Development/GSoC/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "LightGBM",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/lightgbm",
+      "contribution_guide_url": "https://github.com/microsoft/LightGBM/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Magma",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/magma",
+      "contribution_guide_url": "https://github.com/magma/magma/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Matscisoft",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/matscisoft",
+      "contribution_guide_url": "https://github.com/matscisoft/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Maya",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/maya",
+      "contribution_guide_url": "https://github.com/maya-org/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "MDAnalysis",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mdanalysis",
+      "contribution_guide_url": "https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Mesa",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mesa",
+      "contribution_guide_url": "https://mesa3d.org/gsoc-2026.html",
+      "known_patterns": ["/gsoc-2026.html"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Metamask",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/metamask",
+      "contribution_guide_url": "https://github.com/MetaMask/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "MITK",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mitk",
+      "contribution_guide_url": "https://github.com/MTK-opensource/mitk/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Mojav",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mojav",
+      "contribution_guide_url": "https://github.com/mnfv/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Monai",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/monai",
+      "contribution_guide_url": "https://github.com/Project-MONAI/MONAI/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Moonshot",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/moonshot",
+      "contribution_guide_url": "https://github.com/moonshot/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "MyBatis",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mybatis",
+      "contribution_guide_url": "https://github.com/mybatis/mybatis-3/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Neo4j",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/neo4j",
+      "contribution_guide_url": "https://github.com/neo4j/neo4j/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Neurostars",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/neurostars",
+      "contribution_guide_url": "https://github.com/neurostars/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "NFS-Ganesha",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/nfs-ganesha",
+      "contribution_guide_url": "https://github.com/nfs-ganesha/nfs-ganesha/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "NixOS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/nixos",
+      "contribution_guide_url": "https://github.com/NixOS/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "NRF",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/nrf",
+      "contribution_guide_url": "https://github.com/nrf/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Nucleron",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/nucleron",
+      "contribution_guide_url": "https://github.com/nucleron/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "NumPy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/numpy",
+      "contribution_guide_url": "https://github.com/numpy/numpy/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Odyn",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/odyn",
+      "contribution_guide_url": "https://github.com/odyn/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "OGC",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/ogc",
+      "contribution_guide_url": "https://github.com/opengeospatial/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Open Bioinformatics Foundation",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/obf",
+      "contribution_guide_url": "https://github.com/open-bioinformatics/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Open Health Imaging Foundation",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/ohif",
+      "contribution_guide_url": "https://github.com/OHIF/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Open Mined",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/open-mined",
+      "contribution_guide_url": "https://github.com/OpenMined/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "OpenAstronomy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/openastronomy",
+      "contribution_guide_url": "https://github.com/OpenAstronomy/gsoc/blob/master/2026/ideas.md",
+      "known_patterns": ["/2026/ideas.md"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "OpenCV",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/opencv",
+      "contribution_guide_url": "https://github.com/opencv/opencv/wiki/GSoC_2026",
+      "known_patterns": ["/wiki/GSoC_2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "OpenMLOps",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/openmlops",
+      "contribution_guide_url": "https://github.com/openmlops/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "OpenNeuro",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/openneuro",
+      "contribution_guide_url": "https://github.com/OpenNeuroOrg/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "OpenSustain",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/opensustain",
+      "contribution_guide_url": "https://github.com/opensustain-tech/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Open Telemetry",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/opentelemetry",
+      "contribution_guide_url": "https://github.com/open-telemetry/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "OpenJS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/openjs",
+      "contribution_guide_url": "https://github.com/openjs-foundation/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "OSGeo",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/osgeo",
+      "contribution_guide_url": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2026",
+      "known_patterns": ["/wiki/Google_Summer_of_Code_2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Osmose",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/osmose",
+      "contribution_guide_url": "https://github.com/OSGeo/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Pandas",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pandas",
+      "contribution_guide_url": "https://github.com/pandas-dev/pandas/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Plone",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/plone",
+      "contribution_guide_url": "https://plone.org/community/gsoc/2026",
+      "known_patterns": ["/community/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "PMD",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pmd",
+      "contribution_guide_url": "https://github.com/pmd/pmd/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PostHog",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/posthog",
+      "contribution_guide_url": "https://github.com/PostHog/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "PyData",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pydata",
+      "contribution_guide_url": "https://github.com/pydata/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PyPA",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pypa",
+      "contribution_guide_url": "https://wiki.python.org/moin/GoogleSummerOfCode/PyPA/2026",
+      "known_patterns": ["/moin/GoogleSummerOfCode/PyPA/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "PyTorch",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pytorch",
+      "contribution_guide_url": "https://github.com/pytorch/pytorch/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "QGIS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/qgis",
+      "contribution_guide_url": "https://www.qgis.org/en/site/getinvolved/gsoc/2026",
+      "known_patterns": ["/getinvolved/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Raku",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/raku",
+      "contribution_guide_url": "https://github.com/raku/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Raspberry Pi",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/raspberrypi",
+      "contribution_guide_url": "https://github.com/raspberrypi/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "RustSec",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/rustsec",
+      "contribution_guide_url": "https://github.com/rustsec/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Scikit",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/scikit",
+      "contribution_guide_url": "https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Scons",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/scons",
+      "contribution_guide_url": "https://github.com/SCons/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Scrapy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/scrapy",
+      "contribution_guide_url": "https://github.com/scrapy/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Scikit-HEP",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/scikit-hep",
+      "contribution_guide_url": "https://github.com/scikit-hep/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Spack",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/spack",
+      "contribution_guide_url": "https://github.com/spack/spack/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Stanford",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/stanford",
+      "contribution_guide_url": "https://github.com/stanford/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Sympy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/sympy",
+      "contribution_guide_url": "https://github.com/sympy/sympy/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "TBB",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/tbb",
+      "contribution_guide_url": "https://github.com/oneapi-src/oneTBB/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Tender",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/tender",
+      "contribution_guide_url": "https://github.com/tendermint/tendermint/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "The Software Freedom Conservancy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/sfc",
+      "contribution_guide_url": "https://sfconservancy.org/gsoc/2026",
+      "known_patterns": ["/gsoc/2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Umbrello",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/umbrello",
+      "contribution_guide_url": "https://github.com/KDE/umbrello/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "VLC",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/vlc",
+      "contribution_guide_url": "https://github.com/videolan/vlc/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Wikimedia",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/wikimedia",
+      "contribution_guide_url": "https://www.mediawiki.org/wiki/Google_Summer_of_Code_2026",
+      "known_patterns": ["/wiki/Google_Summer_of_Code_2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "WasmEdge",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/wasmedge",
+      "contribution_guide_url": "https://github.com/WasmEdge/WasmEdge/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Xarray",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/xarray",
+      "contribution_guide_url": "https://github.com/pydata/xarray/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Zulip",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/zulip",
+      "contribution_guide_url": "https://github.com/zulip/zulip/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Astropy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/astropy",
+      "contribution_guide_url": "https://github.com/astropy/astropy/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Beets",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/beets",
+      "contribution_guide_url": "https://github.com/beetbox/beets/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Boost",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/boost",
+      "contribution_guide_url": "https://github.com/boostorg/boost/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Buildbot",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/buildbot",
+      "contribution_guide_url": "https://github.com/buildbot/buildbot/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Coviolis",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/coviolis",
+      "contribution_guide_url": "https://github.com/coviolis/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Dask",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/dask",
+      "contribution_guide_url": "https://github.com/dask/dask/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Django",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/django",
+      "contribution_guide_url": "https://github.com/django/django/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "ESPResCo",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/espressco",
+      "contribution_guide_url": "https://github.com/espressomd/espresso/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Frappe",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/frappe",
+      "contribution_guide_url": "https://github.com/frappe/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "GEANT",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/geant",
+      "contribution_guide_url": "https://github.com/GEANT/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "GEF",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gef",
+      "contribution_guide_url": "https://github.com/hugsy/gef/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Goumbook",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/goumbook",
+      "contribution_guide_url": "https://github.com/goumbook/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Hypothesis",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/hypothesis",
+      "contribution_guide_url": "https://github.com/hypothesis/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Invenio",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/invenio",
+      "contribution_guide_url": "https://github.com/inveniosoftware/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Julia",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/julia",
+      "contribution_guide_url": "https://github.com/JuliaLang/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Kubernetes",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/kubernetes",
+      "contribution_guide_url": "https://github.com/kubernetes/community/wiki/Google-Summer-of-Code-2026",
+      "known_patterns": ["/wiki/Google-Summer-of-Code-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "LibreTV",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/libretv",
+      "contribution_guide_url": "https://github.com/LibreTV/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "MapStore",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mapstore",
+      "contribution_guide_url": "https://github.com/geosolutions-it/mapstore2/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Matplotlib",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/matplotlib",
+      "contribution_guide_url": "https://github.com/matplotlib/matplotlib/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "MNE-Python",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mne-python",
+      "contribution_guide_url": "https://github.com/mne-tools/mne-python/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Mockito",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mockito",
+      "contribution_guide_url": "https://github.com/mockito/mockito/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Netlify",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/netlify",
+      "contribution_guide_url": "https://github.com/netlify/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "NixOS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/nixos",
+      "contribution_guide_url": "https://github.com/NixOS/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Node.js",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/nodejs",
+      "contribution_guide_url": "https://github.com/nodejs/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Numba",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/numba",
+      "contribution_guide_url": "https://github.com/numba/numba/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "OpenWISP",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/openwisp",
+      "contribution_guide_url": "https://github.com/openwisp/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "OSM",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/osm",
+      "contribution_guide_url": "https://github.com/OSMFueling/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Pallets",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pallets",
+      "contribution_guide_url": "https://github.com/pallets/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Pelican",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pelican",
+      "contribution_guide_url": "https://github.com/getpelican/pelican/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PlatformIO",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/platformio",
+      "contribution_guide_url": "https://github.com/platformio/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Polars",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/polars",
+      "contribution_guide_url": "https://github.com/pola-rs/polars/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PyCQA",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pycqa",
+      "contribution_guide_url": "https://github.com/PyCQA/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PyCon",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pycon",
+      "contribution_guide_url": "https://github.com/pycon/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PyData",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pydata",
+      "contribution_guide_url": "https://github.com/pydata/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PyG",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pyg",
+      "contribution_guide_url": "https://github.com/pyg-team/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PyO3",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pyo3",
+      "contribution_guide_url": "https://github.com/PyO3/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "PyVista",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/pyvista",
+      "contribution_guide_url": "https://github.com/pyvista/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "QubesOS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/qubesos",
+      "contribution_guide_url": "https://github.com/QubesOS/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Rclone",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/rclone",
+      "contribution_guide_url": "https://github.com/rclone/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "React",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/react",
+      "contribution_guide_url": "https://github.com/facebook/react/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Redis",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/redis",
+      "contribution_guide_url": "https://github.com/redis/redis/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Robot Framework",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/robotframework",
+      "contribution_guide_url": "https://github.com/robotframework/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Sage",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/sage",
+      "contribution_guide_url": "https://github.com/sagemath/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Sentry",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/sentry",
+      "contribution_guide_url": "https://github.com/getsentry/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "SHI",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/shi",
+      "contribution_guide_url": "https://github.com/SHI/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "SimPy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/simpy",
+      "contribution_guide_url": "https://github.com/simpy/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Sklearn",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/sklearn",
+      "contribution_guide_url": "https://github.com/scikit-learn/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Solidity",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/solidity",
+      "contribution_guide_url": "https://github.com/ethereum/solidity/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Sphinx",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/sphinx",
+      "contribution_guide_url": "https://github.com/sphinx-doc/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Streamlit",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/streamlit",
+      "contribution_guide_url": "https://github.com/streamlit/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Tauri",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/tauri",
+      "contribution_guide_url": "https://github.com/tauri-apps/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Tock",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/tock",
+      "contribution_guide_url": "https://github.com/tock/tock/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Tor",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/tor",
+      "contribution_guide_url": "https://gitlab.torproject.org/gsoc/2026/-/wikis",
+      "known_patterns": ["/gsoc/2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Trixi",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/trixi",
+      "contribution_guide_url": "https://github.com/trixi-framework/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Upland",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/upland",
+      "contribution_guide_url": "https://github.com/upland/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "V",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/v",
+      "contribution_guide_url": "https://github.com/vlang/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Vercel",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/vercel",
+      "contribution_guide_url": "https://github.com/vercel/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "VSCode",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/vscode",
+      "contribution_guide_url": "https://github.com/microsoft/vscode/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Vue",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/vue",
+      "contribution_guide_url": "https://github.com/vuejs/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Wikimedia",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/wikimedia",
+      "contribution_guide_url": "https://www.mediawiki.org/wiki/Google_Summer_of_Code_2026",
+      "known_patterns": ["/wiki/Google_Summer_of_Code_2026"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Wireshark",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/wireshark",
+      "contribution_guide_url": "https://gitlab.com/wireshark/wireshark/-/wikis/GSoC/2026",
+      "known_patterns": ["/wikis/GSoC/2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Wagtail",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/wagtail",
+      "contribution_guide_url": "https://github.com/wagtail/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Xonsh",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/xonsh",
+      "contribution_guide_url": "https://github.com/xonsh/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Zap",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/zap",
+      "contribution_guide_url": "https://github.com/zaproxy/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Zcash",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/zcash",
+      "contribution_guide_url": "https://github.com/zcash/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Zulip",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/zulip",
+      "contribution_guide_url": "https://github.com/zulip/zulip/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "coRex",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/corex",
+      "contribution_guide_url": "https://github.com/corex/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "ml5",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/ml5",
+      "contribution_guide_url": "https://github.com/ml5js/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "nano",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/nano",
+      "contribution_guide_url": "https://github.com/nanocurrency/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "typelevel",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/typelevel",
+      "contribution_guide_url": "https://github.com/typelevel/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "AMR",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/amr",
+      "contribution_guide_url": "https://github.com/AMR-ICS/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Bazel",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/bazel",
+      "contribution_guide_url": "https://github.com/bazelbuild/bazel/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "CFE",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/cfe",
+      "contribution_guide_url": "https://github.com/cfengine/core/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "CITAL",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/cital",
+      "contribution_guide_url": "https://github.com/cital-ai/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Claw",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/claw",
+      "contribution_guide_url": "https://github.com/claw-lang/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Cloudflare",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/cloudflare",
+      "contribution_guide_url": "https://github.com/cloudflare/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Code4recovery",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/code4recovery",
+      "contribution_guide_url": "https://github.com/code4recovery/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Collective",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/collective",
+      "contribution_guide_url": "https://github.com/collective/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Cosmos",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/cosmos",
+      "contribution_guide_url": "https://github.com/cosmos/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "CrossBrowsing",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/crossbrowsing",
+      "contribution_guide_url": "https://github.com/crossbrowsing/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Cucumber",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/cucumber",
+      "contribution_guide_url": "https://github.com/cucumber/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "DBeaver",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/dbeaver",
+      "contribution_guide_url": "https://github.com/dbeaver/dbeaver/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "DevSpace",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/devspace",
+      "contribution_guide_url": "https://github.com/DevSpace/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "DuckDB",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/duckdb",
+      "contribution_guide_url": "https://github.com/duckdb/duckdb/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Elastic",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/elastic",
+      "contribution_guide_url": "https://github.com/elastic/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Electron",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/electron",
+      "contribution_guide_url": "https://github.com/electron/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Exercism",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/exercism",
+      "contribution_guide_url": "https://github.com/exercism/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "F-Droid",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/f-droid",
+      "contribution_guide_url": "https://gitlab.com/fdroid/gsoc/-/wikis/2026",
+      "known_patterns": ["/wikis/2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "FastAPI",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/fastapi",
+      "contribution_guide_url": "https://github.com/tiangolo/fastapi/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Flet",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/flet",
+      "contribution_guide_url": "https://github.com/flet-dev/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Fluent",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/fluent",
+      "contribution_guide_url": "https://github.com/project-fluent/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "FontForge",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/fontforge",
+      "contribution_guide_url": "https://github.com/fontforge/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Fossify",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/fossify",
+      "contribution_guide_url": "https://github.com/FossifyOrg/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "FreeCAD",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/freecad",
+      "contribution_guide_url": "https://github.com/FreeCAD/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Fury",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/fury",
+      "contribution_guide_url": "https://github.com/fury-gl/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Gatsby",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gatsby",
+      "contribution_guide_url": "https://github.com/gatsbyjs/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Gitea",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gitea",
+      "contribution_guide_url": "https://github.com/go-gitea/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Git",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/git",
+      "contribution_guide_url": "https://github.com/git/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "GitLab",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gitlab",
+      "contribution_guide_url": "https://github.com/gitlab/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Glow",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/glow",
+      "contribution_guide_url": "https://github.com/glow-lang/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "GnuCash",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gnucash",
+      "contribution_guide_url": "https://github.com/GnuCashProject/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "GNU",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/gnu",
+      "contribution_guide_url": "https://www.gnu.org/software/gsoc/2026/",
+      "known_patterns": ["/software/gsoc/2026/"],
+      "platform_type": "custom_website"
+    },
+    {
+      "org_name": "Go",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/golang",
+      "contribution_guide_url": "https://github.com/golang/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Grapl",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/grapl",
+      "contribution_guide_url": "https://github.com/grapl-security/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "GraphBLAT",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/graphblat",
+      "contribution_guide_url": "https://github.com/GraphBLAT/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Helm",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/helm",
+      "contribution_guide_url": "https://github.com/helm/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Home Assistant",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/home-assistant",
+      "contribution_guide_url": "https://github.com/home-assistant/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Homebrew",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/homebrew",
+      "contribution_guide_url": "https://github.com/Homebrew/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Houdini",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/houdini",
+      "contribution_guide_url": "https://github.com/houdini/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "IRIS",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/iris",
+      "contribution_guide_url": "https://github.com/iris-networks/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Illumos",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/illumos",
+      "contribution_guide_url": "https://github.com/illumos/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "InstructLab",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/instructlab",
+      "contribution_guide_url": "https://github.com/instructlab/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Jupyter",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/jupyter",
+      "contribution_guide_url": "https://github.com/jupyter/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Kibela",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/kibela",
+      "contribution_guide_url": "https://github.com/kibela/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Kino",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/kino",
+      "contribution_guide_url": "https://github.com/kino-lang/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Ktor",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/ktor",
+      "contribution_guide_url": "https://github.com/ktorm/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "LXDE",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/lxde",
+      "contribution_guide_url": "https://github.com/lxde/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Laravel",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/laravel",
+      "contribution_guide_url": "https://github.com/laravel/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Lazarus",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/lazarus",
+      "contribution_guide_url": "https://github.com/lazarus-ide/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Less",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/less",
+      "contribution_guide_url": "https://github.com/less/less.js/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "LevelDB",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/leveldb",
+      "contribution_guide_url": "https://github.com/google/leveldb/wiki/GSoC-2026",
+      "known_patterns": ["/wiki/GSoC-2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "LibHr",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/libhr",
+      "contribution_guide_url": "https://github.com/libhr/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Linebender",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/linebender",
+      "contribution_guide_url": "https://github.com/linebender/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Losant",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/losant",
+      "contribution_guide_url": "https://github.com/losant/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "MDN",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mdn",
+      "contribution_guide_url": "https://github.com/mdn/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Mastodon",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mastodon",
+      "contribution_guide_url": "https://github.com/mastodon/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Mattermost",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mattermost",
+      "contribution_guide_url": "https://github.com/mattermost/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Mermaid",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mermaid",
+      "contribution_guide_url": "https://github.com/mermaid-js/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Meson",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/meson",
+      "contribution_guide_url": "https://github.com/mesonbuild/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Milvus",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/milvus",
+      "contribution_guide_url": "https://github.com/milvus-io/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Mint",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mint",
+      "contribution_guide_url": "https://github.com/mint-lang/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Mitmproxy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mitmproxy",
+      "contribution_guide_url": "https://github.com/mitmproxy/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "MkDocs",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mkdocs",
+      "contribution_guide_url": "https://github.com/mkdocs/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Mobilenet",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mobilenet",
+      "contribution_guide_url": "https://github.com/mobilenet/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Mopidy",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/mopidy",
+      "contribution_guide_url": "https://github.com/mopidy/gsoc/wiki/2026",
+      "known_patterns": ["/wiki/2026"],
+      "platform_type": "github_wiki"
+    },
+    {
+      "org_name": "Muse",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/muse",
+      "contribution_guide_url": "https://github.com/muse-dev/gsoc-2026",
+      "known_patterns": ["/gsoc-2026"],
+      "platform_type": "github_repo"
+    },
+    {
+      "org_name": "Nanovg",
+      "gsoc_page_url": "https://summerofcode.withgoogle.com/organizations/nan
